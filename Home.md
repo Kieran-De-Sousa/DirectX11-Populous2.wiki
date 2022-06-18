@@ -9,7 +9,7 @@ This wiki serves as the collection point for both the Game Design Document (GDD)
 Please find the gameplay videos and team members' key contributions below. Navigate to the GDD and TDD via the menus on the right side of the screen.
 
 ## Group Members                                
-**Ben Rose** _(WzrdIsTaken)_                                       <br>
+**[Ben Rose](https://wzrdistaken.github.io/)**                                      <br>
 * ECS Backend
 * Driver Backend/Handlers
 * Unit System
@@ -21,7 +21,7 @@ Please find the gameplay videos and team members' key contributions below. Navig
 * Animation
 * Cloud System 
 
-**Norbert Kupeczki** _(NorbertKupeczki)_                         <br>
+**[Norbert Kupeczki](https://github.com/NorbertKupeczki)**                       <br>
 * Abilities 
 * Particles / Emitters
 * Leader System
@@ -30,21 +30,21 @@ Please find the gameplay videos and team members' key contributions below. Navig
 * Merging / Version Control
 * Bug fixing
 
-**Tom Pasley** _(Moosish)_                                        <br>
+**[Tom Pasley](https://moosish.github.io/)**                                       <br>
 * Tilemap / Terrain Editing
 * Isometric unit movment
 * Pathfinding
 * Animations/Sprites
 * Various bug fixes 
 
-**Kieran De Sousa** _(Kieran-De-Sousa)_                               <br>
+**[Kieran De Sousa](https://kieran-de-sousa.github.io/)**                              <br>
 * UI
 * Scene Handler & Scenes
 * Arcade and Clean builds
 * Autoscaling
 * Text System 
 
-**Csongor-Zsolt Horosnyi** _(c2-horosnyi)_                          <br>
+**[Csongor-Zsolt Horosnyi](https://github.com/c2-horosnyi)**                          <br>
 * Ability AI / Heatmap
 * Sprog AI
 * Settling / Settlements
