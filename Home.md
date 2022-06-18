@@ -70,5 +70,5 @@ Alpha Video: &nbsp; https://youtu.be/ras6Bqy5834
 * [Asset Pipeline](https://drive.google.com/file/d/1xkSTwQvw-r5tjqa0NI-xsDsiZErIwwAd/view?usp=sharing)
 * [Class structure](https://drive.google.com/file/d/1gHBuIF_gRwGw8lSqXdqHzJnBzQUs-7Nt/view?usp=sharing)
 * [Arcade and Vanilla build documentation](https://drive.google.com/file/d/1QhKnv5th07Md_5m2C4eu37Yp4DZQ0pPt/view?usp=sharing)
-* [Game Design Document](https://github.com/GamesTech/GEP-2022-Purple/wiki/Game-Design-Document) _Link to GitHub Wiki_
-* [Technical Design Document](https://github.com/GamesTech/GEP-2022-Purple/wiki/Technical-Design-Document) _Link to GitHub Wiki_
+* [Game Design Document](https://github.com/Kieran-De-Sousa/DirectX11-Populous2/wiki/Game-Design-Document) _Link to GitHub Wiki_
+* [Technical Design Document](https://github.com/Kieran-De-Sousa/DirectX11-Populous2/wiki/Technical-Design-Document) _Link to GitHub Wiki_
